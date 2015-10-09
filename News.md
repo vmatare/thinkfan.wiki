@@ -1,6 +1,6 @@
 thinkfan 0.99
 =============
-This is a complete rewrite in C++. It works surprisingly well already, but I need to wait for more feedback and testing, also because I don't use on my own laptop anymore. A nice new feature (I think) is the support for temperature sensors on nVidia graphic chips via NVML. It belongs to the proprietary nVidia driver, but it's loaded dynamically so we don't end up with a link-time dependency on the nVidia driver. Please people of Github, test it and send pull requests ;-)
+This is the 1.0 branch and a complete rewrite in C++. It works surprisingly well already, but I need to wait for more feedback and testing, also because I don't use on my own laptop anymore. A nice new feature (I think) is the support for temperature sensors on nVidia graphic chips via NVML. It belongs to the proprietary nVidia driver, but it's loaded dynamically so we don't end up with a link-time dependency on the nVidia driver. Please people of Github, test it and send pull requests ;-)
 
 
 thinkfan 0.9.1
