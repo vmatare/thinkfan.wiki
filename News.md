@@ -1,6 +1,5 @@
 thinkfan 0.9.1
 ==============
-
 This is a minor update which adds a small but useful feature:
 
 On receipt of a SIGUSR1, thinkfan will now print the current known
