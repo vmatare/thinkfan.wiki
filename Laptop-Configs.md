@@ -1,4 +1,4 @@
-# Various Lenovo Thinkpads
+# Lenovo Thinkpads (various)
 
 - Driven by the [coretemp sensor](https://www.kernel.org/doc/html/latest/hwmon/coretemp.html)
 - Name-based sensor search (robust against sensor indices changing by module load order)
