@@ -1,4 +1,9 @@
-# Lenovo Thinkpad T520
+# Various Lenovo Thinkpads
+
+- Driven by the [coretemp sensor](https://www.kernel.org/doc/html/latest/hwmon/coretemp.html)
+- Name-based sensor search (robust against sensor indices changing by module load order)
+- Fan overdrive above 80°C (via the `thinkpad_acpi` kernel module)
+- Ignores all but the highest temperature across all sensors
 
 ```yaml
 sensors:
